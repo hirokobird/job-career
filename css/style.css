@@ -1,0 +1,742 @@
+@charset "UTF-8";
+
+/* ============================================================
+   【カラーカスタマイズ早見表】
+   このポートフォリオでは以下のテーマカラーを使っています。
+   自分の好きな色に変えたい場合は、各箇所のコメントを目印に
+   カラーコードを変更してみてください。
+
+   ・ページ外側の背景色     ： #eef4f7（うすいブルーグレー）
+   ・左カラムの背景色       ： #d8eaf4（さわやかなペールブルー）
+   ・メインのテーマカラー   ： #2b6e8f（落ち着いたブルー）
+   ・アクセントカラー       ： #7de6d6（さわやかなミントグリーン）
+   ・見出し帯の背景色       ： #cce6f4（うすい水色）
+   ・強調マーカーの色       ： #fff066（黄色マーカー）
+   ・基本の文字色           ： #2d353a（読みやすい濃いグレー）
+   ============================================================ */
+
+/* ▼ 全体リセットと基本フォント設定 */
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  /* 【ここを変更】サイト全体のフォントが変わります */
+  font-family: "Inter", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  font-weight: 400;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.7;
+  /* 【ここを変更】サイト全体の基本の文字色が変わります */
+  color: #2d353a;
+  /* 【ここを変更】ページ外側の背景色が変わります */
+  background-color: #eef4f7;
+}
+
+/* ============================================================
+   ヘッダー・ナビゲーション
+   ============================================================ */
+header {
+  /* 【ここを変更】上部ナビゲーションバーの背景色が変わります */
+  background-color: #ffffff;
+  /* 【ここを変更】ナビゲーション下のアクセント線の色が変わります */
+  border-bottom: 4px solid #7de6d6;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header nav {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 14px 0;
+}
+
+header ul li a {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  /* 【ここを変更】ナビゲーションの文字色が変わります */
+  color: #2d353a;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+header ul li a:hover {
+  /* 【ここを変更】ナビゲーションにマウスを乗せた時の背景色・文字色が変わります */
+  background-color: #d8eaf4;
+  color: #2b6e8f;
+}
+
+/* ============================================================
+   メインコンテナ（職務経歴書シート全体）
+   ============================================================ */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  /* 【ここを変更】ポートフォリオ用紙本体の背景色が変わります */
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(45, 53, 58, 0.08);
+}
+
+section {
+  padding: 50px 44px;
+  /* 【ここを変更】各セクション同士の区切り線の色が変わります */
+  border-bottom: 1px solid #e1ebf0;
+  /* 上部ナビゲーション（sticky）でリンク先が隠れないための余白 */
+  scroll-margin-top: 64px;
+}
+
+/* 共通セクション見出し（職務要約・自己PR） */
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  /* 【ここを変更】セクション見出しの文字色が変わります */
+  color: #2b6e8f;
+  margin-bottom: 24px;
+  padding-left: 16px;
+  /* 【ここを変更】セクション見出し左側の縦線の色が変わります */
+  border-left: 5px solid #2b6e8f;
+}
+
+/* 中央揃えにしたい見出し（自己PR） */
+.center-title {
+  width: fit-content;
+  margin: 0 auto 36px auto;
+  padding-left: 0;
+  padding-bottom: 8px;
+  border-left: none;
+  /* 【ここを変更】中央見出しの下線の色が変わります */
+  border-bottom: 3px solid #7de6d6;
+}
+
+/* ============================================================
+   1. プロフィール・略歴・スキル（左右2カラム）
+   ============================================================ */
+.profile-section {
+  display: flex;
+  padding: 0;
+}
+
+/* 左カラム（サイドバーエリア） */
+.profile-left {
+  width: 36%;
+  padding: 44px 30px;
+  /* 【ここを変更】左カラム（プロフィール側）の背景色が変わります */
+  background-color: #d8eaf4;
+}
+
+.name-area {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.name-area .ruby {
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  /* 【ここを変更】ふりがなの文字色が変わります */
+  color: #556670;
+}
+
+.name-area h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin: 4px 0;
+  /* 【ここを変更】氏名（h1）の文字色が変わります */
+  color: #2d353a;
+}
+
+.name-area .name-en {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  /* 【ここを変更】ローマ字表記の文字色が変わります */
+  color: #2b6e8f;
+}
+
+/* 丸いプロフィール写真 */
+.profile-img {
+  width: 190px;
+  height: 190px;
+  margin: 0 auto 22px auto;
+}
+
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* 【ここを変更】%の値を変更するとプロフィール写真の上下位置が変わります */
+  object-position: center 40%; 
+  border-radius: 50%;
+  /* 【ここを変更】プロフィール写真を囲む丸い枠線の色が変わります */
+  border: 8px solid #7de6d6;
+  background-color: #ffffff;
+}
+
+/* 職種ラベル */
+.job-title {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  /* 【ここを変更】職種バッジの文字色・背景色が変わります */
+  color: #2b6e8f;
+  background-color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 30px;
+  margin-bottom: 32px;
+}
+
+/* 左カラム内の小見出し（PROFILE / CONTACT） */
+.side-block {
+  margin-bottom: 28px;
+}
+
+.side-block h2 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  /* 【ここを変更】左カラムの見出し文字色が変わります */
+  color: #2b6e8f;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  /* 【ここを変更】左カラムの見出し下の点線の色が変わります */
+  border-bottom: 2px dotted #8ab4c9;
+}
+
+.side-block ul li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  word-break: break-all;
+}
+
+.side-block ul li a {
+  /* 【ここを変更】左カラム内リンク（メール・電話など）の文字色が変わります */
+  color: #2b6e8f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s, opacity 0.2s;
+}
+
+.side-block ul li a:hover {
+  /* 【ここを変更】左カラム内リンクにマウスを乗せた時の文字色が変わります */
+  color: #1c4e68;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+/* 右カラム（COMPANY HISTORY / SKILL / OTHER） */
+.profile-right {
+  width: 64%;
+  padding: 44px 40px;
+  /* 【ここを変更】右カラムの背景色が変わります */
+  background-color: #ffffff;
+}
+
+.right-block {
+  margin-bottom: 36px;
+}
+
+.right-block:last-child {
+  margin-bottom: 0;
+}
+
+.right-block h2 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  /* 【ここを変更】右カラムの見出し文字色が変わります */
+  color: #2b6e8f;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* 見出しの左横に短い横線を付ける装飾 */
+.right-block h2::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  /* 【ここを変更】見出し横の短い線の色が変わります */
+  background-color: #2b6e8f;
+}
+
+/* COMPANY HISTORY リスト */
+.company-history ul li {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  /* 【ここを変更】略歴ごとの下点線の色が変わります */
+  border-bottom: 1px dotted #cbd9e0;
+}
+
+.company-history ul li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.history-date {
+  width: 96px;
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: 14px;
+  /* 【ここを変更】略歴の年月の文字色が変わります */
+  color: #2b6e8f;
+}
+
+.history-detail p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* SKILL（スキルバー） */
+.skill-box {
+  /* 【ここを変更】スキル一覧ボックスの背景色が変わります */
+  background-color: #f3f9fc;
+  padding: 18px 22px;
+  border-radius: 10px;
+  /* 【ここを変更】スキル一覧ボックスの枠線の色が変わります */
+  border: 1px solid #d5e7f0;
+}
+
+.skill-scale {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 120px;
+  margin-right: 82px;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  /* 【ここを変更】スキル目盛り（0〜5）の文字色が変わります */
+  color: #556670;
+}
+
+.skill-box ul li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.skill-box ul li:last-child {
+  margin-bottom: 0;
+}
+
+.skill-name {
+  width: 106px;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.skill-bar {
+  flex: 1;
+  height: 12px;
+  /* 【ここを変更】スキルバーの背景（未達部分）の色が変わります */
+  background-color: #d6e4ec;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-level {
+  display: block;
+  height: 100%;
+  /* 【ここを変更】スキルバーのメーター（達成部分）の色が変わります */
+  background-color: #2b6e8f;
+  border-radius: 10px;
+}
+
+/* スキルの長さ調整用クラス（HTML側のクラス名を変えると長さが変わります） */
+.level-100 {
+  width: 100%;
+}
+
+.level-90 {
+  width: 90%;
+}
+
+.level-80 {
+  width: 80%;
+}
+
+.level-70 {
+  width: 70%;
+}
+
+.level-60 {
+  width: 60%;
+}
+
+.level-50 {
+  width: 50%;
+}
+
+.level-40 {
+  width: 40%;
+}
+
+.level-30 {
+  width: 30%;
+}
+
+.skill-term {
+  width: 68px;
+  flex-shrink: 0;
+  font-size: 13px;
+  text-align: right;
+  /* 【ここを変更】経験年数の文字色が変わります */
+  color: #556670;
+}
+
+/* OTHER（資格・受賞歴） */
+.other ul li {
+  font-size: 15px;
+  margin-bottom: 8px;
+  padding-left: 14px;
+  position: relative;
+}
+
+.other ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  /* 【ここを変更】OTHER項目の先頭の丸点の色が変わります */
+  background-color: #7de6d6;
+}
+
+/* ============================================================
+   2. 職務要約
+   ============================================================ */
+.summary {
+  /* 【ここを変更】職務要約セクションの背景色が変わります */
+  background-color: #f7fbfd;
+}
+
+.summary-body p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.summary-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   3. 自己PR（3カラム）
+   ============================================================ */
+.pr {
+  /* 【ここを変更】自己PRセクションの背景色が変わります */
+  background-color: #ffffff;
+}
+
+.pr ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.pr ul li {
+  padding-right: 24px;
+  /* 【ここを変更】自己PRの各項目を分ける縦点線の色が変わります */
+  border-right: 1px dashed #b8cfd9;
+}
+
+.pr ul li:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.pr ul li h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  min-height: 54px;
+  /* 【ここを変更】自己PRの各タイトル（h3）の文字色が変わります */
+  color: #2b6e8f;
+}
+
+.explain {
+  display: grid;
+  gap: 14px;
+}
+
+.explain p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ============================================================
+   4. 職務経歴（タイムライン形式）
+   ============================================================ */
+.career {
+  /* 【ここを変更】職務経歴セクションの背景色が変わります */
+  background-color: #ffffff;
+  border-bottom: none;
+}
+
+/* 水色の帯見出し */
+.career-heading {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  /* 【ここを変更】職務経歴の見出し文字色が変わります */
+  color: #2d353a;
+  /* 【ここを変更】職務経歴の見出し帯の背景色が変わります */
+  background-color: #cce6f4;
+  padding: 12px 24px;
+  margin-bottom: 40px;
+  border-radius: 4px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.career-heading span {
+  font-size: 16px;
+  font-weight: 700;
+  /* 【ここを変更】見出し横の日本語サブタイトルの色が変わります */
+  color: #2b6e8f;
+}
+
+/* タイムライン全体（左の縦線） */
+.career-timeline {
+  position: relative;
+  margin-left: 16px;
+  padding-left: 36px;
+  /* 【ここを変更】タイムラインの縦線の色が変わります */
+  border-left: 3px solid #2d353a;
+}
+
+.career-item {
+  position: relative;
+  display: flex;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.career-item:last-child {
+  margin-bottom: 0;
+}
+
+/* タイムライン上の丸い印（●） */
+.career-item::before {
+  content: "";
+  position: absolute;
+  left: -47px;
+  top: 6px;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  /* 【ここを変更】タイムライン上の丸点の色が変わります */
+  background-color: #2d353a;
+  border: 3px solid #ffffff;
+}
+
+/* 在籍期間エリア */
+.career-period {
+  width: 120px;
+  flex-shrink: 0;
+  text-align: center;
+  font-weight: 700;
+  font-size: 15px;
+  /* 【ここを変更】在籍期間の文字色が変わります */
+  color: #2d353a;
+}
+
+.period-bar {
+  margin: 4px 0;
+  color: #8aa3b0;
+}
+
+/* 職務経歴の詳細エリア */
+.career-content {
+  flex: 1;
+}
+
+.career-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  /* 【ここを変更】会社名（h3）の文字色が変わります */
+  color: #2d353a;
+}
+
+.company-meta li {
+  font-size: 14px;
+  /* 【ここを変更】事業内容・資本金などの文字色が変わります */
+  color: #4f5e66;
+  margin-bottom: 4px;
+}
+
+/* 斜線風の区切りライン */
+.career-divider {
+  height: 10px;
+  margin: 16px 0;
+  /* 【ここを変更】斜線デザインの区切り線の色が変わります */
+  background-image: repeating-linear-gradient(-45deg,
+      #8fa8b5 0,
+      #8fa8b5 2px,
+      transparent 2px,
+      transparent 8px);
+}
+
+/* 職務内容の箇条書きエリア */
+.career-list {
+  margin-bottom: 16px;
+  padding-left: 20px;
+}
+
+.career-list li {
+  /* 全体リセットで消した箇条書きの黒丸（・）を表示する設定 */
+  list-style-type: disc;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 4px;
+  /* 【ここを変更】箇条書きテキストの文字色が変わります */
+  color: #2d353a;
+}
+
+.career-list li::marker {
+  /* 【ここを変更】箇条書きの丸点（・）の色が変わります */
+  color: #2b6e8f;
+}
+
+.career-label {
+  font-size: 14px;
+  font-weight: 700;
+  /* 【ここを変更】<職務内容> や <退職理由> のラベル文字色が変わります */
+  color: #2b6e8f;
+  margin-bottom: 8px;
+}
+
+.career-block p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* 退職理由・アピール用の淡い囲みボックス */
+.career-note {
+  /* 【ここを変更】退職理由・実績ボックスの背景色が変わります */
+  background-color: #f0f7fb;
+  padding: 16px 20px;
+  border-radius: 8px;
+}
+
+.career-note p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 蛍光ペン風の強調マーカー */
+.highlight {
+  /* 【ここを変更】文章の強調マーカーの色が変わります */
+  background: linear-gradient(transparent 45%, #fff066 45%);
+  font-weight: 700;
+  padding: 0 2px;
+}
+
+/* ============================================================
+   フッター
+   ============================================================ */
+footer {
+  /* 【ここを変更】フッター全体の背景色が変わります */
+  background-color: #7de6d6;
+  /* 【ここを変更】フッターの文字色が変わります */
+  color: #2d353a;
+  padding: 20px 30px;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+}
+
+footer>p {
+  text-align: center;
+  font-weight: 700;
+}
+
+/* ============================================================
+   スマートフォン表示対応（画面幅768px以下のレイアウト）
+   ============================================================ */
+@media (max-width: 768px) {
+  header ul {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  main {
+    margin: 0;
+  }
+
+  section {
+    padding: 36px 20px;
+  }
+
+  .profile-section {
+    flex-direction: column;
+  }
+
+  .profile-left,
+  .profile-right {
+    width: 100%;
+    padding: 32px 20px;
+  }
+
+  .pr ul {
+    grid-template-columns: 1fr;
+  }
+
+  .pr ul li {
+    border-right: none;
+    border-bottom: 1px dashed #b8cfd9;
+    padding-right: 0;
+    padding-bottom: 24px;
+  }
+
+  .pr ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .pr ul li h3 {
+    min-height: auto;
+  }
+
+  .career-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .career-period {
+    width: auto;
+    display: flex;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .period-bar {
+    margin: 0;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- 背景の円 -->
+  <circle cx="120" cy="120" r="120" fill="#eef6fa" />
+  <!-- スーツ（肩・胴体） -->
+  <path d="M36 226 C42 178 76 160 120 160 C164 160 198 178 204 226 Z" fill="#5da0c8" />
+  <!-- シャツ（襟元） -->
+  <polygon points="100,160 120,210 140,160" fill="#ffffff" />
+  <!-- ネクタイ -->
+  <polygon points="116,170 124,170 127,210 120,224 113,210" fill="#2b6e8f" />
+  <polygon points="115,163 125,163 123,172 117,172" fill="#2b6e8f" />
+  <!-- 首 -->
+  <rect x="106" y="138" width="28" height="26" rx="8" fill="#ffffff" stroke="#5da0c8" stroke-width="3" />
+  <!-- 顔 -->
+  <ellipse cx="120" cy="104" rx="38" ry="44" fill="#ffffff" stroke="#5da0c8" stroke-width="3" />
+  <!-- 髪型 -->
+  <path d="M80 100 C78 66 96 50 122 50 C148 50 164 68 160 100 C156 84 146 76 134 74 C120 84 102 86 80 100 Z" fill="#5da0c8" />
+</svg>

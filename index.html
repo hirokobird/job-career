@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Fonts（すっきり見やすい日本語・英字フォントを読み込み） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>フロンテ 英子 | 職務経歴書ポートフォリオ</title>
+</head>
+
+<body>
+  <!-- ▼ ヘッダー：ページ内移動用のナビゲーション -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#profile">PROFILE</a></li>
+        <li><a href="#summary">職務要約</a></li>
+        <li><a href="#pr">自己PR</a></li>
+        <li><a href="#career">職務経歴</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ▼ メインコンテンツ（職務経歴書シート本体） -->
+  <main>
+    <!-- ==================================================
+           1. プロフィール・略歴・スキル（左右2カラム）
+           ※ 自分の氏名・写真・プロフィール・スキルに書き換えてください
+         ================================================== -->
+    <section id="profile" class="profile-section">
+      <!-- 左カラム：名前・顔写真・基本情報・連絡先 -->
+      <div class="profile-left">
+        <div class="name-area">
+          <p class="ruby">ふろんて えいこ</p>
+          <h1>フロンテ 英子</h1>
+          <p class="name-en">FRONTE EIKO</p>
+        </div>
+
+        <!-- プロフィール写真：imagesフォルダに自分の写真を入れてsrcを書き換える -->
+        <p class="profile-img">
+          <img src="images/profiel_eiko01.webp" alt="フロンテ英子のプロフィール写真" />
+        </p>
+
+        <p class="job-title">Webデザイナー / ディレクター</p>
+
+        <div class="side-block">
+          <h2>PROFILE</h2>
+          <ul>
+            <li>20XX年X月X日生まれ</li>
+            <li>○○県○○市出身</li>
+            <!-- <li>Instagram | @*******</li> -->
+            <li>
+              GitHub |<br />
+              https://github.com/********
+            </li>
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <h2>CONTACT</h2>
+          <!-- href内も自分のメールアドレス・電話番号に書き換えてください -->
+          <ul>
+            <li>E-MAIL | <a href="mailto:eiko.fronte@example.jp">eiko.fronte@example.jp</a></li>
+            <li>TEL | <a href="tel:090-XXXX-○○○○">090-XXXX-○○○○</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 右カラム：職歴概要・スキル・資格その他 -->
+      <div class="profile-right">
+        <!-- 職歴概要 -->
+        <div class="right-block company-history">
+          <h2>COMPANY HISTORY</h2>
+          <ul>
+            <li>
+              <p class="history-date">20XX年X月</p>
+              <div class="history-detail">
+                <p>株式会社○○○○入社</p>
+                <p>東京本社第2制作部に配属</p>
+                <p>コーディング・Webデザインを担当</p>
+              </div>
+            </li>
+            <li>
+              <p class="history-date">20XX年X月</p>
+              <div class="history-detail">
+                <p>株式会社△△△入社</p>
+                <p>Webクリエイティブ局に配属</p>
+                <p>Webデザイン・ディレクションを担当</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- スキル一覧（バーの長さはCSSの level-90 等のクラスで調整） -->
+        <div class="right-block skill">
+          <h2>SKILL</h2>
+          <div class="skill-box">
+            <div class="skill-scale">
+              <span>0</span>
+              <span>5</span>
+            </div>
+            <ul>
+              <li>
+                <p class="skill-name">Python</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-70"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+              <li>
+                <p class="skill-name">PHP</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-70"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+              <li>
+                <p class="skill-name">JavaScript</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-80"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+              <li>
+                <p class="skill-name">HTML</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-90"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+              <li>
+                <p class="skill-name">CSS</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-90"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+              <li>
+                <p class="skill-name">制作進行管理</p>
+                <div class="skill-bar">
+                  <span class="skill-level level-60"></span>
+                </div>
+                <p class="skill-term">X年Xヶ月</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 資格・受賞歴・その他 -->
+        <div class="right-block other">
+          <h2>OTHER</h2>
+          <ul>
+            <li>20XX年X月　TOEIC公開テストXXX点</li>
+            <li>20XX年X月　Python 3 エンジニア認定基礎試験</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+           2. 職務要約
+         ================================================== -->
+    <section id="summary" class="summary">
+      <h2 class="section-title">職務要約</h2>
+      <div class="summary-body">
+        <p>
+          株式会社○○○○に入社し、コーダーとしてECサイトの運用に従事。20XX年からはWebデザイナーとして大手ECサイトのキャンペーンや車保険企業のコーポレートサイトリニューアルなど10件以上のサイト制作に携わりました。
+        </p>
+        <p>
+          20XX年からは株式会社△△△でWebデザイン業務を続けるほか、Webディレクター補佐として顧客の要件定義も経験。デザインを提案し、制作できるWebディレクターとして企業のサイト運営や制作に尽力しています。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================================================
+           3. 自己PR（3カラム構成）
+         ================================================== -->
+    <section id="pr" class="pr">
+      <h2 class="section-title center-title">自己PR</h2>
+      <ul>
+        <li>
+          <h3>ユーザー第一主義</h3>
+          <div class="explain">
+            <p>
+              ユーザーにとって本当に使いやすいデザインにすることが結果的に高い効果を生むと考えています。
+            </p>
+            <p>
+              納品後も顧客からデータをもらい、ユーザー行動をもとにサイトを改善。その意欲を買われ、他案件も受注できました。
+            </p>
+          </div>
+        </li>
+        <li>
+          <h3>デザインとディレクションのハイブリッド</h3>
+          <div class="explain">
+            <p>
+              Webデザイナーとしての経験を活かしたディレクションが得意です。
+            </p>
+            <p>
+              顧客とその場でデザインをどう修正するか提案できるので、スムーズなやりとりを可能にしています。
+            </p>
+          </div>
+        </li>
+        <li>
+          <h3>Webサイトデザインに対する向上心</h3>
+          <div class="explain">
+            <p>
+              プライベートで好きなWebデザインのサイトを紹介するブログを運営しています。
+            </p>
+            <p>
+              告知用X(旧Twitter)はフォロワー数XXXX人と認知度も高く、日々の情報発信に役立てています。
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ==================================================
+           4. 職務経歴（タイムライン形式：社数が増えてもliを増やせばOK）
+         ================================================== -->
+    <section id="career" class="career">
+      <h2 class="career-heading">
+        JOB CAREER <span>職務経歴</span>
+      </h2>
+
+      <ul class="career-timeline">
+        <!-- ▼ 1社目（職歴を増やす場合は、この <li>〜</li> をコピーして追加） -->
+        <li class="career-item">
+          <div class="career-period">
+            <p>20XX年4月</p>
+            <p class="period-bar">｜</p>
+            <p>20XX年3月</p>
+          </div>
+          <div class="career-content">
+            <h3>株式会社○○○○</h3>
+            <ul class="company-meta">
+              <li>[事業内容] Webサイト制作・ECサイト運用</li>
+              <li>[資本金] 1,000万円</li>
+              <li>[従業員数] 50名</li>
+            </ul>
+
+            <div class="career-divider"></div>
+
+            <div class="career-block">
+              <!-- 職務内容の箇条書きエリア -->
+              <ul class="career-list">
+                <li>東京本社第2制作部 配属（コーダー / Webデザイナー）</li>
+                <li>ECサイトの更新・運用およびバナー制作</li>
+                <li>キャンペーンLP・コーポレートサイトの制作・リニューアル</li>
+              </ul>
+              <p class="career-label">&lt;職務内容&gt;</p>
+              <p>
+                東京本社第2制作部に配属<br />
+                コーダーとしてECサイトの更新・運用業務（HTML・CSSコーディング、バナー制作、商品ページ更新 等）を担当。
+              </p>
+              <p>
+                20XX年よりWebデザイナーとして、<span
+                  class="highlight">大手ECサイトのキャンペーンLPや車保険企業のコーポレートサイトリニューアルなど、10件以上のサイト制作に従事</span>。
+              </p>
+            </div>
+
+            <div class="career-divider"></div>
+
+            <div class="career-note">
+              <p class="career-label">&lt;退職理由&gt;</p>
+              <p>
+                デザイン制作にやりがいを感じていましたが、「企画や要件定義などの上流工程から顧客と関わりたい」という思いから、ディレクション業務に挑戦できる環境を求めて転職いたしました。
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- ▼ 2社目 -->
+        <li class="career-item">
+          <div class="career-period">
+            <p>20XX年4月</p>
+            <p class="period-bar">｜</p>
+            <p>現 在</p>
+          </div>
+          <div class="career-content">
+            <h3>株式会社△△△</h3>
+            <ul class="company-meta">
+              <li>[事業内容] Webデザイン・デジタルマーケティング支援</li>
+              <li>[資本金] 3,000万円</li>
+              <li>[従業員数] 120名</li>
+            </ul>
+
+            <div class="career-divider"></div>
+
+            <div class="career-block">
+              <!-- 職務内容の箇条書きエリア -->
+              <ul class="career-list">
+                <li>Webクリエイティブ局 配属（Webデザイナー / ディレクター補佐）</li>
+                <li>顧客ヒアリング・要件定義・ワイヤーフレーム作成</li>
+                <li>デザイン提案・制作進行管理および納品後のUI改善</li>
+              </ul>
+              <p class="career-label">&lt;職務内容&gt;</p>
+              <p>
+                Webクリエイティブ局に配属<br />
+                Webデザイナー兼ディレクター補佐として、顧客ヒアリング・要件定義・ワイヤーフレーム作成・デザイン提案・制作進行管理まで一貫して担当。
+              </p>
+              <p>
+                納品後の<span class="highlight">アクセス解析データをもとにしたUI改善提案により、既存顧客からの継続案件および新規案件の受注に貢献</span>。
+              </p>
+            </div>
+
+            <div class="career-divider"></div>
+
+            <div class="career-note">
+              <p class="career-label">&lt;実績・アピール&gt;</p>
+              <p>
+                デザインとディレクションの両面を担える強みを活かし、顧客とその場で修正案を具体化しながらスムーズにプロジェクトを推進した実績があります。
+              </p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ▼ フッター -->
+  <footer>
+    <p>フロンテ 英子 | Webデザイナー・ディレクター ポートフォリオ</p>
+  </footer>
+</body>
+
+</html>
